@@ -48,3 +48,8 @@ The Light Phone III features a monochrome e-ink display. Standard Android UI wid
 ### Decision
 1. The SDK provides Jetpack Compose UI primitives (`:sdk:ui`) featuring custom typography (`LightText`), high-contrast themes (`LightTheme`), and e-ink friendly modal dialogs.
 2. Custom Android Lint rules (`:lint-rules`) enforce e-ink contrast rules and flag unauthorized background execution patterns during compile time.
+
+## Additional decision
+
+- [Detached audio](detached_audio.md) — service-owned playback that survives a
+  tool leaving the foreground.
