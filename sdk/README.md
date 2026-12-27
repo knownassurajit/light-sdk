@@ -1,24 +1,18 @@
-# 🔌 Light SDK Core (`light-sdk/sdk`)
+# SDK modules
 
-The `sdk` module contains the official core Kotlin SDK library for building minimalist Light Phone applications and system integrations.
+The `sdk/` directory is a container project for several Gradle subprojects and
+has no source tree of its own. The modules included by `settings.gradle.kts` are:
 
----
+| Module | Role |
+|---|---|
+| [`:sdk:client`](client/) | SDK library used by tools. |
+| [`:sdk:ui`](ui/) | Light UI components and theme. |
+| [`:sdk:shared`](shared/) | Client/server shared models and contracts. |
+| [`:sdk:server`](server/) | LightOS-side SDK service. |
+| [`:sdk:emulator`](emulator/) | LightOS emulator app. |
+| [`:sdk:digest`](digest/) | Digest utilities. |
+| [`:sdk:trust`](trust/) | Trust statements, bundles, storage, and install policy. |
+| [`:sdk:trust-apksig`](trust-apksig/) | APK source-stamp verification implementation. |
+| [`:sdk:trust-android-validation`](trust-android-validation/) | Android validation harness for trust behavior. |
 
-## 🏗️ Structure & Exports
-
-```text
-sdk/
-├── src/main/java/com/light/sdk/
-│   ├── LightSDK.kt        # Core SDK initialization & capabilities registry
-│   ├── api/               # Hardware & system service interop APIs
-│   └── models/            # Data models & contract specifications
-└── build.gradle.kts       # Library publishing & compilation config
-```
-
----
-
-## ⚙️ Compilation & Testing
-
-```bash
-./gradlew :sdk:test
-```
+Run all Gradle tests from the repository root with `./gradlew test`.

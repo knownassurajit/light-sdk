@@ -56,10 +56,5 @@ __pycache__/
 OVERVIEW.md
 **/OVERVIEW.md
 
-# ECC / Cursor local logs
-.cursor/*.log
-.cursor/ecc-install-state.json
-.ecc/
-
 ### Signing keys ###
 /signer/keys/

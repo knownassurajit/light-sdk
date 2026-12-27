@@ -26,6 +26,9 @@ A Java library that contains constants and data models shared between `client` a
 ### [`:sdk:emulator`](../../sdk/emulator)
 An Android application meant to serve as a very simple LightOS emulator. It should be [run as a system app](../system_app) on an Android emulator. It does not do all the things LightOS does! It is really just meant to be a wrapper for the `server` library so you can test how your `tool` will feel on real Light hardware.
 
+### Trust and artifact modules
+The current SDK also includes [`:sdk:digest`](../../sdk/digest), [`:sdk:trust`](../../sdk/trust), [`:sdk:trust-apksig`](../../sdk/trust-apksig), and [`:sdk:trust-android-validation`](../../sdk/trust-android-validation), alongside the top-level [`signer`](../../signer/README.md) tooling and [`trust-format`](../../trust-format/README.md) contract. Together they provide the trust statement, bundle, APK verification, and install-policy flow described in [tool signing and trust statements](../tool_signing/).
+
 ### [`:examples:[x]`](../../examples)
 The examples directory contains a few different tools that were built using the SDK libraries.
 
